@@ -132,6 +132,6 @@ The project uses `.gitignore` files in both the root and `frontend/` folders to 
 
 ---
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Author](https://img.shields.io/badge/Author-Keerthan%20B%20M-blue.svg)](https://github.com/Keerthan2024)
+[![Author](https://img.shields.io/badge/Author-Chirag%20O-blue.svg)](https://github.com/Chirag-O2004)
 
 > Built for educational and demonstration purposes. Contributions welcome!
